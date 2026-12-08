@@ -1,0 +1,24 @@
+name: second_channel_batch_posting
+title: Second Channel Batch Posting
+description: Schedule a finished batch of short clips to a second YouTube channel in small verified groups without overflow or wrong channel uploads.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next batch of at least ten episodes scheduled to the second channel completes in groups of five or fewer with no context overflow failure, no upload to the wrong channel, missing episodes skipped without breaking the group count, and blocked thumbnails queued for later application.
+    window_days: 30
+  evidence_handles:
+  - message:assistant-msg-7d80c1f3-3d82-bf44-4134-4252b93710cc
+  - message:assistant-msg-c9051fba-c2f7-4e59-af67-03f332e0a2a3
+  - work_id:18766c06-8bd0-4742-890b-856f21fced4e
+  - message:32ba9251
+  - message:e8c6f77d
+  - message:db2c149b
+  needs_review: false
+  rationale: A delegated batch of twelve episodes overflowed its context at the end, and groups of five then succeeded without error (messages assistant-msg-7d80c1f3 and assistant-msg-c9051fba, plus the context overflow failure at work 18766c06). The same workflow hit a channel switch near miss where the active channel was still the main channel at the start of a batch (message 32ba9251) and a custom thumbnail daily limit that required queueing thumbnails for later (message e8c6f77d), before all 35 videos verified scheduled (message db2c149b). The unmanaged youtube_clipper skill covers cutting clips from a YouTube video, not scheduling a finished batch to a second channel, so this new managed skill captures the distinct batch scheduling method.
+  review_after: 2027-01-06T09:09:35.392608+00:00
+  reviewed_at: 2026-12-07T09:09:35.392608+00:00
+  run_id: sirun_6f3d2796d9544f4e8a5ebd6bdb3e5169
