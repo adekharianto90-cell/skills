@@ -1,0 +1,25 @@
+name: blender_long_render_survival
+title: Blender Long Render Survival
+description: Keep a multi hour Blender render alive across agent sessions and VM restarts, resume without losing finished frames, and verify progress with a monitor.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next completed long render keeps its verified final file intact after the service is stopped, sends no duplicate notice for the same segment and frame, and has its monitor removed after finish.
+    window_days: 30
+  evidence_handles:
+  - message:assistant-msg-8120aa50-3d82-bf44-4134-4252b93710cc
+  - message:a880386e-3d82-bf44-4134-4252b93710cc
+  - message:53b9ab97
+  - message:a58acd00
+  - message:0a93bffe
+  - message:72855783
+  - AGENTS.md watchdog pgrep self-match lesson bambu 6 Des
+  needs_review: false
+  rationale: The Cermin render service restart-loop overwrote a finished final with a half file until the service was stopped and the final rebuilt, and the Angkot finish also required stopping the service and deleting the monitor cron (message:assistant-msg-8120aa50, message:a880386e). The same monitor emitted duplicate DISTART notices for one segment and frame (messages 53b9ab97 and a58acd00, and 0a93bffe and 72855783). The managed skill covers launch, resume and VM restart recovery but has no finish and stop step and no duplicate notice guard, so this update adds both plus the recorded watchdog pgrep self-match guard.
+  review_after: 2027-01-06T09:09:35.392608+00:00
+  reviewed_at: 2026-12-07T09:09:35.392608+00:00
+  run_id: sirun_6f3d2796d9544f4e8a5ebd6bdb3e5169
