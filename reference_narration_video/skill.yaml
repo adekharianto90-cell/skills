@@ -1,0 +1,24 @@
+name: reference_narration_video
+title: Reference-Faithful Narration Video
+description: Make narration videos from a user supplied reference video or images without copying its scenes or its characters, and verify every clip frame before delivery.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next storyboard and final video review catches prop and body penetration, box shaped grass, edge cut characters, text overlap on faces or hats, and repeated on screen words before the user reports them.
+    window_days: 30
+  evidence_handles:
+  - message:560abc73-461f-4543-986b-059a34aa6e6b
+  - message:assistant-msg-4ffb95e5
+  - message:1c766f29
+  - message:assistant-msg-d16c5c96
+  - message:assistant-msg-ef8976b4
+  - message:assistant-msg-8120aa50-3d82-bf44-4134-4252b93710cc
+  needs_review: false
+  rationale: The user caught grass drawn as small boxes and a mirror card penetrating Bu Sari, and the assistant admitted it missed both in verification (messages 560abc73, assistant-msg-4ffb95e5, 1c766f29, assistant-msg-d16c5c96). A later fix also found a head cut at the frame edge (assistant-msg-ef8976b4), and the final check still noted a repeated word, a payoff card over a hat, and a character half out of frame (assistant-msg-8120aa50). The managed skill already checks character overlap and signage, but not prop versus body penetration, texture shape, edge framing, text overlap, or repeated on screen words, so this update adds those five checks.
+  review_after: 2027-01-06T09:09:35.392608+00:00
+  reviewed_at: 2026-12-07T09:09:35.392608+00:00
+  run_id: sirun_6f3d2796d9544f4e8a5ebd6bdb3e5169
