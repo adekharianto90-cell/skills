@@ -1,0 +1,23 @@
+name: gemini_tts_voiceover_safety
+title: Safe Gemini TTS Voiceover
+description: Generate Gemini TTS voiceover without style instructions being read aloud, and verify each file before mux or render.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next Gemini TTS voiceover batch generated with this method has no style instruction read aloud and matches the script language in every file, verified by transcribing the first 10 seconds of each file before mux or render, with any failed file regenerated with an explicit empty style before use.
+    window_days: 30
+  evidence_handles:
+  - /home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini-tts.py line 66 default --style sentence and line 74 prepend of style to text
+  - MEMORY.md Sumur Tua defect entry 2026-12-02 19:18 WIB 19 files read the style sentence aloud
+  - message:assistant-msg-cf617493 transcription found the style sentence in the voiceover files
+  - message:assistant-msg-8a5bb5b6 19 of 19 files regenerated with --style empty and verified clean
+  - AGENTS.md lesson that TTS text must be narration only with explicit --style empty and a first 10 seconds transcription check
+  needs_review: false
+  rationale: The helper at /home/hatch/workspace/custom-connectors/custom.google-gemini/bin/gemini-tts.py defaults to the style sentence in line 66 and prepends it to the text in line 74, so omitting the flag reads the instruction aloud. MEMORY.md records the Sumur Tua defect on 2026-12-02 where 19 files read that sentence aloud, message:assistant-msg-cf617493 records the transcription that found it, and message:assistant-msg-8a5bb5b6 records all 19 files regenerated with an empty style and verified clean. AGENTS.md already carries the lesson, but no managed skill teaches it, skill search found no Gemini TTS safety skill, and the custom.google-gemini connector doc has learning null so this loop cannot update it directly. A new managed skill with an explicit empty style and a first 10 seconds transcription gate addresses the repeated mechanism and is measurable in the next batch.
+  review_after: 2027-01-02T08:46:45.334625+00:00
+  reviewed_at: 2026-12-03T08:46:45.334625+00:00
+  run_id: sirun_10ef3ad53e7d4208a6f4bfe65c8b2bc7
