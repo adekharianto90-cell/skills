@@ -1,0 +1,5 @@
+name: youtube-clipper
+title: "YouTube Clipper"
+description: "Memotong video YouTube jadi klip-klip pendek: unduh video dan subtitle dengan yt-dlp, analisis AI jadi bab 2-5 menit, pilih bab lalu potong otomatis dengan ffmpeg, terjemahkan subtitle jadi dua bahasa, bakar subtitle ke video, dan buatkan ringkasan. Gunakan saat pengguna meminta potong klip YouTube, buat recap film dari link, atau ekstrak bagian penting dari video panjang. ADAPTASI INDONESIA 6 Des 2026: subtitle utama Bahasa Indonesia (id, fallback en), terjemahan dua bahasa Indonesia-Inggris (Indonesia di atas), jika subtitle sudah Indonesia tidak perlu diterjemahkan."
+category: "Media"
+include_in_prompt: true
