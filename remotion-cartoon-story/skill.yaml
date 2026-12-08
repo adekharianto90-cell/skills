@@ -1,0 +1,5 @@
+name: remotion-cartoon-story
+title: "Remotion Cartoon Story"
+description: "Make long-form 2D cartoon story videos in the Indonesian moral-tale style (flat characters with thick outlines, wide illustrated backgrounds, virtual zoom/pan camera, amplitude-based lip-sync from voice audio) using Remotion, ready to run in GitHub Codespaces. Use when the user asks for a cartoon story / dongeng / kisah nyata animation video in the 'Penjual Mangga Culas' style, a Remotion template with devcontainer/Codespaces, simple lip-sync, or assembling sprites + backgrounds + voice into an MP4, even if they don't say 'skill'. Horizontal 16:9, long-form (tens of minutes), distinct from cartoon-3d-short (vertical 55-70 s, 3D world), bu-tini-style-storytelling (vertical warung, large round heads) and 2-5d-cartoon-storytelling (vertical 2.5D)."
+category: "Media"
+include_in_prompt: true
