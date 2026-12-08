@@ -1,0 +1,25 @@
+{
+  "name": "cartoon-story",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio --port 3000",
+    "placeholders": "node scripts/make-placeholders.mjs",
+    "tts": "node scripts/tts.mjs",
+    "check": "node scripts/check-assets.mjs",
+    "still": "remotion still Story out/thumb.png --frame=30",
+    "render": "remotion render Story out/video.mp4 --codec=h264 --crf=20 --concurrency=2",
+    "render:preview": "remotion render Story out/preview.mp4 --scale=0.5 --crf=28 --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/media-utils": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "typescript": "^5.5.0"
+  }
+}
