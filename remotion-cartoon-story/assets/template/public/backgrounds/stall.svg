@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#7ec3f0"/>
+  <rect y="560" width="1920" height="520" fill="#6fb34a"/>
+  <circle cx="300" cy="220" r="70" fill="#fff6c8"/>
+  <rect x="60" y="0" width="240" height="700" fill="#7a4a24"/>
+  <ellipse cx="260" cy="60" rx="520" ry="150" fill="#2f8a3a"/>
+  <rect x="520" y="820" width="900" height="40" fill="#8a5a2b"/>
+  <text x="960" y="70" font-size="40" text-anchor="middle" fill="#fff" font-family="Arial">PLACEHOLDER: lapak mangga</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#b9a58c"/>
+  <rect y="880" width="1920" height="200" fill="#6f6a66"/>
+  <rect x="140" y="150" width="260" height="360" fill="#2d3438" stroke="#6b3f1d" stroke-width="18"/>
+  <rect x="760" y="110" width="400" height="260" fill="#5da7d8" stroke="#6b3f1d" stroke-width="14"/>
+  <rect x="640" y="760" width="760" height="130" fill="#7a4a24"/>
+  <text x="960" y="70" font-size="40" text-anchor="middle" fill="#fff" font-family="Arial">PLACEHOLDER: ruang dalam rumah</text>
+</svg>
