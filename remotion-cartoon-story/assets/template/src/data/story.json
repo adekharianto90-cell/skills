@@ -1,0 +1,67 @@
+{
+  "showCaptions": false,
+  "bgm": null,
+  "bgmVolume": 0.12,
+  "characters": {
+    "budi": {
+      "name": "Budi",
+      "voice": "id-ID-ArdiNeural",
+      "sprites": {
+        "neutral": {
+          "closed": "budi/neutral_closed.svg",
+          "small": "budi/neutral_small.svg",
+          "open": "budi/neutral_open.svg",
+          "blink": "budi/neutral_blink.svg"
+        }
+      }
+    },
+    "sari": {
+      "name": "Sari",
+      "voice": "id-ID-GadisNeural",
+      "sprites": {
+        "neutral": {
+          "closed": "sari/neutral_closed.svg",
+          "small": "sari/neutral_small.svg",
+          "open": "sari/neutral_open.svg",
+          "blink": "sari/neutral_blink.svg"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "s01-wide-room",
+      "bg": "room.svg",
+      "minSec": 3,
+      "transition": "fade",
+      "camera": {"from": {"x": 960, "y": 540, "scale": 1.0}, "to": {"x": 960, "y": 560, "scale": 1.25}, "ease": "inOut"},
+      "characters": [
+        {"id": "budi", "pose": "neutral", "x": 640, "y": 960, "height": 620},
+        {"id": "sari", "pose": "neutral", "x": 1280, "y": 960, "height": 580, "enter": "slideRight"}
+      ]
+    },
+    {
+      "id": "s02-budi-speaks",
+      "bg": "room.svg",
+      "voice": "demo.wav",
+      "line": {"speaker": "budi", "text": "Mangga ini manis sekali, Bu."},
+      "camera": {"from": {"x": 760, "y": 520, "scale": 1.5}, "to": {"x": 700, "y": 500, "scale": 1.85}, "ease": "out"},
+      "characters": [
+        {"id": "budi", "pose": "neutral", "x": 640, "y": 960, "height": 620, "speaking": true, "enter": "none"},
+        {"id": "sari", "pose": "neutral", "x": 1280, "y": 960, "height": 580, "enter": "none"}
+      ]
+    },
+    {
+      "id": "s03-sari-speaks",
+      "bg": "stall.svg",
+      "voice": "demo.wav",
+      "line": {"speaker": "sari", "text": "Jangan dijual lagi, itu bukan punya kita."},
+      "transition": "dip",
+      "camera": {"from": {"x": 1180, "y": 540, "scale": 1.3}, "to": {"x": 1240, "y": 520, "scale": 1.7}, "ease": "inOut"},
+      "characters": [
+        {"id": "budi", "pose": "neutral", "x": 640, "y": 960, "height": 620, "enter": "none"},
+        {"id": "sari", "pose": "neutral", "x": 1280, "y": 960, "height": 580, "speaking": true, "enter": "none"}
+      ]
+    }
+  ]
+}
